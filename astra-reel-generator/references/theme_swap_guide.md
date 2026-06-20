@@ -73,3 +73,21 @@ Note: the code-block syntax highlighting colors (the VS Code Dark+ palette —
 `#dcdcaa`, `#ce9178`, `#569cd6`, etc.) do NOT change between themes — those stay
 fixed across every language since they represent the code itself, not the Notes
 paper styling.
+
+## Signature block contrast (important — apply to every new theme)
+
+The bottom "Follow @unlockmemory.official... — Astra, Guardian of Reason"
+signature block has previously shipped with too-light text against the paper
+background (insufficient contrast at small sizes, especially the italic
+signature line). When deriving a new theme, do NOT just lightly tint the
+signature text the same way as other paper-toned elements — keep it
+**significantly darker and bolder** than you might expect:
+
+- Main signature text color: a near-black shade of the accent hue (e.g. for
+  blue: `#0a1f30`; for amber: `#1a0e00`) — NOT a medium-tone tint
+- Font weight: 600 for body text, 800 for the @handle specifically
+- Font size: 19px minimum (not 18px) for this block specifically
+
+This was a real bug reported by the end user after shipping — always sanity
+check this block's contrast against the paper background before considering a
+new theme done.

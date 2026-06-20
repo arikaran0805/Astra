@@ -1,5 +1,5 @@
 ---
-name: astra-reel-generator
+name: astra
 description: Generate "Astra's Challenge" Instagram reel images for the UnlockMemory brand — a VS Code scene with a floating Apple Notes window showing a coding challenge (Python, SQL, or any other language). Trigger on bare "/astra" (show available commands), "/astra add {language}", "/astra create {language}" (e.g. "/astra create python"), "/astra info {language}", "/astra info list" (show every registered language), or plain requests to create/make/build an "Astra reel," "Astra challenge," or coding-challenge Instagram post for UnlockMemory/Astra — even without slash syntax. Also trigger when the user wants to add a new programming language, asks what number/colour/template a language uses, wants to see all languages at once, or wants a caption and hashtags for an Astra reel. Use proactively whenever Astra, UnlockMemory, InterviewUnlocked, or coding interview reels for Instagram come up.
 ---
 
