@@ -1,0 +1,51 @@
+{
+  "_comment": "Registry of languages used in Astra's Challenge series. Each language has a unique accent color (used for the Notes window theme, star icon, CTA text, and title bar tint) and a running challenge counter. When a new language is requested, pick a new color that is visually distinct from every color already listed below, confirm it with the user, then add a new entry here.",
+
+  "languages": {
+    "python": {
+      "display_name": "Python",
+      "accent_color": "#3776AB",
+      "secondary_color": "#FFD43B",
+      "comment_syntax": "#",
+      "theme": "light_blue",
+      "template_base": "template_blue.html",
+      "last_challenge_number": 6,
+      "used_questions": [
+        "lambda closure late-binding (funcs.append(lambda: i))",
+        "bool truthiness of empty string, space, '0'",
+        "UnboundLocalError scoping (x=5, foo() prints then reassigns x)",
+        "string concat vs int add vs string repeat (\"5\"+\"5\", 5+5, \"5\"*3)",
+        "exponent right-associativity (2 ** 3 ** 2)",
+        "negative-step slice [-1:-3:-1] (most expect [3,2,1], actual is [3,2])"
+      ]
+    },
+    "sql": {
+      "display_name": "SQL",
+      "accent_color": "#b85c00",
+      "secondary_color": "#E97627",
+      "comment_syntax": "--",
+      "theme": "warm_amber",
+      "template_base": "template_amber.html",
+      "last_challenge_number": 3,
+      "used_questions": [
+        "NULL = NULL returns NULL not TRUE",
+        "salary != NULL returns 0 rows (NULL comparison)",
+        "5 / 2 integer division truncates to 2",
+        "1 = '1' implicit type coercion (SHELVED - not yet posted)"
+      ]
+    }
+  },
+
+  "color_palette_used": [
+    "#3776AB",
+    "#b85c00"
+  ],
+
+  "color_suggestions_for_new_languages": [
+    {"name": "violet/purple", "hex": "#7C5CBF", "good_for": "JavaScript-adjacent or general purpose languages"},
+    {"name": "forest green", "hex": "#2E7D4F", "good_for": "Go, Rust, systems languages"},
+    {"name": "crimson/red", "hex": "#C0392B", "good_for": "Java, C++, enterprise languages"},
+    {"name": "teal", "hex": "#1690A0", "good_for": "TypeScript, Swift"},
+    {"name": "rose/pink", "hex": "#C2517F", "good_for": "Ruby"}
+  ]
+}
